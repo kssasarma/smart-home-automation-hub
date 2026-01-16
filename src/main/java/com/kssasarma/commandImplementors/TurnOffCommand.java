@@ -12,12 +12,12 @@ public class TurnOffCommand implements Command {
 
 	@Override
 	public void execute() {
-		device.turnOn();
+		device.turnOff();
 	}
 
 	@Override
 	public void undo() {
-		device.turnOff();
+		device.turnOn();
 	}
 
 }

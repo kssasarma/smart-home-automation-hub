@@ -19,8 +19,7 @@ public class DeviceFactory {
 			System.out.println("Creating Door Locks Device: " + name);
 			return new DoorLocks(name);
 		default:
-			System.out.println("Invalid device type: " + type);
-			return null;
+			throw new IllegalArgumentException("Unknown device type: " + type);
 		}
 
 	}

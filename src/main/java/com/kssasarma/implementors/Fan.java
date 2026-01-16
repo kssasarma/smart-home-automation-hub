@@ -32,9 +32,7 @@ public class Fan implements Device {
 		// The fan is not turned on, turn it on for motion detected or high temperature
 		if (!isOn && (eventType.equals("MOTION_DETECTED") || eventType.equals("HIGH_TEMPERATURE"))) {
 			turnOn();
-		} else if
-		// The fan is turned on, turn it off for no motion detected
-		(eventType.equals("NO_MOTION")) {
+		} else if (eventType.equals("NO_MOTION")) {// The fan is turned on, turn it off for no motion detected
 			turnOff();
 		}
 
